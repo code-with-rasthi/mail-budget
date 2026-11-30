@@ -1,0 +1,28 @@
+{
+  "name": "puck-playground",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "typecheck": "tsc --noEmit",
+    "dev:alt": "NEXT_DIST_DIR=.next-alt next dev -p 3200"
+  },
+  "dependencies": {
+    "@puckeditor/core": "0.24.0",
+    "@react-email/components": "1.0.12",
+    "@react-email/render": "2.3.1",
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "sanitize-html": "2.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/sanitize-html": "2.16.0",
+    "typescript": "5.9.3"
+  }
+}
